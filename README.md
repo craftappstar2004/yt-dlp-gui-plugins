@@ -62,3 +62,4 @@ Turn on the log pane on day one and leave it on. You will learn how the plugin c
 Yt Dlp GUI Plugins is a third-party graphical front end for yt-dlp. yt-dlp and YouTube are the property of their respective owners, and this project is not affiliated with or endorsed by either. Plugin behaviour depends on the individual plugin's author.
 
 <!-- m:228e95b666 -->
+
